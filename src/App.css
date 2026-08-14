@@ -1,0 +1,84 @@
+body {
+  background: #111;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* NETFLIX-like theme adjustments */
+body {
+  background: var(--bg);
+  color: #e6e6e6;
+}
+
+.netflix-brand{
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 1.45rem;
+}
+
+.netflix-nav-link{
+  color: #cfcfcf;
+  transition: color 180ms ease, transform 180ms ease;
+}
+.netflix-nav-link:hover{
+  color: white;
+  transform: translateY(-1px);
+}
+
+.btn-primary{
+  background: var(--accent);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  box-shadow: var(--card-shadow);
+}
+
+.netflix-button{
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  border-radius: 3px;
+  transition: transform 160ms ease, opacity 160ms ease;
+}
+
+/* Square login/profile icon like Netflix */
+.netflix-login-icon{
+  width: 40px;
+  height: 40px;
+  background: var(--accent);
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  border-radius: 6px;
+  box-shadow: var(--card-shadow);
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.netflix-login-icon:hover{
+  transform: translateY(-2px);
+}
+
+/* Profile image when user is signed in (square) */
+.netflix-login-icon-profile{
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  box-shadow: var(--card-shadow);
+  object-fit: cover;
+  display: inline-block;
+}
+
+.hero-title-accent {
+  border-left: 8px solid var(--accent);
+  padding-left: 1rem;
+}
+
+/* stronger poster hover for rows */
+.poster-hover-shadow{
+  box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+  transform: scale(1.2);
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
